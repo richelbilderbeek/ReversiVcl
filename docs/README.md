@@ -9,7 +9,3 @@ See also [Reversi](https://richelbilderbeek.github.io/reversi/).
 ## Screenshots
 
 ![Reversi (VCL) v1.0](pics/GameReversiVcl_1_0.png)
-
-## Links
-
-- [Source code](https://github.com/richelbilderbeek/ReversiVcl)
